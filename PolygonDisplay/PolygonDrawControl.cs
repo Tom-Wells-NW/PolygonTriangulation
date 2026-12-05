@@ -2,6 +2,7 @@
 {
     using System;
     using System.Collections.Generic;
+    using System.ComponentModel;
     using System.Drawing;
     using System.Drawing.Drawing2D;
     using System.Linq;
@@ -103,6 +104,7 @@
         /// <summary>
         /// Gets or sets the current polygon
         /// </summary>
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Polygon Polygon
         {
             get => this.polygon;
@@ -116,6 +118,7 @@
         /// <summary>
         /// Gets or sets the id of the vertex to highlight
         /// </summary>
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int HighlightIndex
         {
             get => this.highlightIndex;
@@ -129,6 +132,7 @@
         /// <summary>
         /// Gets or sets a zoom identifier
         /// </summary>
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int Zoom
         {
             get => this.zoomAsInt;
@@ -143,16 +147,19 @@
         /// <summary>
         /// Gets or sets a value indicating whether the splits are drawn
         /// </summary>
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowSplits { get; set; }
 
         /// <summary>
         /// Gets or sets a value indicating whether that monotones are drawn in a different color.
         /// </summary>
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowMonotones { get; set; }
 
         /// <summary>
         /// Gets or sets the splits
         /// </summary>
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public IReadOnlyCollection<Tuple<int, int>> Splits { get; set; }
 
         /// <summary>
