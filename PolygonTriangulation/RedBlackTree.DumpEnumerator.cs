@@ -42,6 +42,7 @@
             /// <param name="level">the level of node</param>
             /// <param name="maxDepth">the maximum allowed level</param>
             /// <returns>tuple of value, red/black state, node depth</returns>
+            [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.NamingRules", "SA1316:Tuple element names should use correct casing", Justification = "This is a forked repo, no style changes at this time.")]
             private static IEnumerable<(T data, string color, int level)> EnumerateLevels(Node node, int level, int maxDepth)
             {
                 Node left;

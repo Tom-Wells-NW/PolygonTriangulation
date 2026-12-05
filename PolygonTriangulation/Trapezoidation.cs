@@ -34,6 +34,7 @@
     /// <summary>
     /// Splits a polygon into trapezoids and reports necessary splits.
     /// </summary>
+    [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.DocumentationRules", "SA1653:Only one partial declaration should contain summary documentation", Justification = "This is a forked repo, no style changes at this time.")]
     public partial class Trapezoidation
     {
         private const float Epsilon = 1.0E-5f;
@@ -170,6 +171,7 @@
         /// <remarks>
         /// There is never a Begin() where the prev or next is left to start or prev is at same X and below start.
         /// </remarks>
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.NamingRules", "SA1316:Tuple element names should use correct casing", Justification = "This is a forked repo, no style changes at this time.")]
         internal (ITestingTrapezoidEdge lower, ITestingTrapezoidEdge upper) TestBegin(int start, int prev, int next)
         {
             return this.StartNewTrapezoidEdges(start, prev, prev, next, next);
@@ -218,6 +220,7 @@
         /// <remarks>
         /// There is never a Begin() where the prev or next is left to start or prev is at same X and below start.
         /// </remarks>
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.NamingRules", "SA1316:Tuple element names should use correct casing", Justification = "This is a forked repo, no style changes at this time.")]
         private (TrapezoidEdge lower, TrapezoidEdge upper) StartNewTrapezoidEdges(int start, int prev, int prevUnique, int next, int nextUnique)
         {
             var lower = new TrapezoidEdge(start, prev, prevUnique, true);

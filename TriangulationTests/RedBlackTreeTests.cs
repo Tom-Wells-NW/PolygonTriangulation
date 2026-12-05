@@ -844,7 +844,7 @@
             try
             {
                 tree.Remove(10);
-                Assert.IsFalse(true, "May not reach here");
+                Assert.Fail("May not reach here");
             }
             catch (KeyNotFoundException)
             {

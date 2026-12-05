@@ -14,6 +14,7 @@
     /// <summary>
     /// subclass container
     /// </summary>
+    [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.DocumentationRules", "SA1653:Only one partial declaration should contain summary documentation", Justification = "This is a forked repo, no style changes at this time.")]
     public partial class PlanePolygonBuilder
     {
         /// <summary>

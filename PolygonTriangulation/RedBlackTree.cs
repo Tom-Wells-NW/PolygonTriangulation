@@ -31,6 +31,7 @@
     /// </summary>
     /// <typeparam name="T">type of the stored data</typeparam>
     [System.Diagnostics.CodeAnalysis.SuppressMessage("Naming", "CA1710:Bezeichner müssen ein korrektes Suffix aufweisen", Justification = "The name is fine")]
+    [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.DocumentationRules", "SA1653:Only one partial declaration should contain summary documentation", Justification = "This is a forked repo, no style changes at this time.")]
     public sealed partial class RedBlackTree<T> : ICollection<T>
     {
         /// <summary>
@@ -136,6 +137,7 @@
         /// <param name="lower">the lower value</param>
         /// <param name="higher">the value that is exactly above lower</param>
         /// <returns>the lower node</returns>
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.NamingRules", "SA1316:Tuple element names should use correct casing", Justification = "This is a forked repo, no style changes at this time.")]
         public (IOrderedNode<T> lower, IOrderedNode<T> upper) AddPair(T lower, T higher)
         {
             var lowerNode = this.InsertNode(lower);

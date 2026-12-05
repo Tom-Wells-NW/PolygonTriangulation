@@ -105,6 +105,7 @@
         /// Gets or sets the current polygon
         /// </summary>
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.LayoutRules", "SA1504:All accessors should be single-line or multi-line", Justification = "This is a forked repo, no style changes at this time.")]
         public Polygon Polygon
         {
             get => this.polygon;
@@ -119,6 +120,7 @@
         /// Gets or sets the id of the vertex to highlight
         /// </summary>
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.LayoutRules", "SA1504:All accessors should be single-line or multi-line", Justification = "This is a forked repo, no style changes at this time.")]
         public int HighlightIndex
         {
             get => this.highlightIndex;
@@ -133,6 +135,7 @@
         /// Gets or sets a zoom identifier
         /// </summary>
         [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.LayoutRules", "SA1504:All accessors should be single-line or multi-line", Justification = "This is a forked repo, no style changes at this time.")]
         public int Zoom
         {
             get => this.zoomAsInt;
@@ -479,6 +482,7 @@
         /// <param name="point">the drawing location of the vertex</param>
         /// <param name="vertexTextPosition">the vertex text position</param>
         /// <returns>the text rectancle and the text alignment</returns>
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.ReadabilityRules", "SA1414:Tuple types in signatures should have element names", Justification = "This is a forked repo, no style changes at this time.")]
         private (RectangleF, StringFormat) GetVertexTextRectangle(PointF point, VertexTextPosition vertexTextPosition)
         {
             var offset = this.LogicalToDeviceUnits(3);

@@ -251,7 +251,8 @@
             /// <param name="fromVertex">the from index in the chain</param>
             /// <param name="toVertex">the to index in the chain</param>
             /// <returns>the from and to of one polygon that belongs to the very same polygon id</returns>
-            private (int, int) FindCommonChain(int fromVertex, int toVertex)
+            [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.NamingRules", "SA1316:Tuple element names should use correct casing", Justification = "This is a forked repo, no style changes at this time.")]
+            private (int from, int finalTo) FindCommonChain(int fromVertex, int toVertex)
             {
                 var from = this.originalPolygon.vertexToChain[fromVertex];
                 var firstTo = this.originalPolygon.vertexToChain[toVertex];

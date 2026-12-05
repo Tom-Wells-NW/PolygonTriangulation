@@ -73,6 +73,7 @@
             /// <summary>
             /// Gets or sets a value indicating whether the node is red (true) or black (false)
             /// </summary>
+            [System.Diagnostics.CodeAnalysis.SuppressMessage("StyleCop.CSharp.LayoutRules", "SA1504:All accessors should be single-line or multi-line", Justification = "This is a forked repo, no style changes at this time.")]
             public bool IsRed
             {
                 get => this.color == Color.Red;

@@ -318,6 +318,7 @@
         /// Hence there are no implicit crossings.
         /// As the execution of the job manipulates the chain, it's required to collect all data before.
         /// </remarks>
+        [SuppressMessage("StyleCop.CSharp.NamingRules", "SA1316:Tuple element names should use correct casing", Justification = "This is a forked repo, no style changes at this time.")]
         private (int prev, int next, bool samePolygon)[] CreateVertexFusionJobs(int fusionVertexId)
         {
             var vertex = this.vertexCoordinates[fusionVertexId];
